@@ -1,5 +1,5 @@
 # chatbot
-
+```
 import random
 
 class ChatBot:
@@ -68,9 +68,11 @@ if __name__ == "__main__":
 
         reply = bot.get_response(user)
         print("Bot:", reply)
+```
 
 
-#result:
+
+result:
 
 <img width="1037" height="258" alt="Screenshot 2025-11-15 090646" src="https://github.com/user-attachments/assets/8573198b-9a47-440a-b646-36dcb8153cd8" />
 
